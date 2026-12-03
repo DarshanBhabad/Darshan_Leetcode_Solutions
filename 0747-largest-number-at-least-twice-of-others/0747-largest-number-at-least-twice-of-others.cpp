@@ -15,5 +15,7 @@ public:
             if(i!=mi &&me<nums[i]*2 ) return -1;
         }
         return mi;
+
+        //
     }
 };
