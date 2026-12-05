@@ -1,14 +1,7 @@
 class Solution {
 public:
     string resultingString(string s) {
-        // vector<char>v(26);
-        //treat it a circular
-        //i%n and n-1-i %n 
-
-        // for(int i=0;i<n;i++){
-
-        // }
-
+       
  string ans = "";
 
         for(int i = 0; i < s.size(); i++) {
@@ -47,7 +40,7 @@ public:
 
 
 
-        //my try
+        // my try
         // int n=s.size();
         // if(n==1) return s;
         // string ans="";
