@@ -19,7 +19,9 @@ public:
             right.push(num);
         }
 
-        // Step 2: Balance the two heaps
+        // Step 2: Balance the two heaps // just to find median in O(1)
+        //if elements are odd the left size will be greater than rights 
+        //if even then boths top
 
         if (left.size() > right.size() + 1) {
             right.push(left.top());
