@@ -23,7 +23,7 @@ public:
         //if elements are odd the left size will be greater than rights 
         //if even then boths top
 
-        if (left.size() > right.size() + 1) {
+        if (left.size() > right.size() + 1) { //to maintain size diff // left will have exactly same elemnts as right or one extra element 
             right.push(left.top());
             left.pop();
         }
