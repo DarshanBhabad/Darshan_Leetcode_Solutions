@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3952-maximum-total-value-of-covered-indices](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3952-maximum-total-value-of-covered-indices/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
 ## Dynamic Programming
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3693-climbing-stairs-ii](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3952-maximum-total-value-of-covered-indices](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3952-maximum-total-value-of-covered-indices/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3612-process-string-with-special-operations-i](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3952-maximum-total-value-of-covered-indices](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3952-maximum-total-value-of-covered-indices/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -573,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3689-maximum-total-subarray-value-i](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3952-maximum-total-value-of-covered-indices](https://github.com/DarshanBhabad/Darshan_Leetcode_Solutions/tree/main/3952-maximum-total-value-of-covered-indices/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
