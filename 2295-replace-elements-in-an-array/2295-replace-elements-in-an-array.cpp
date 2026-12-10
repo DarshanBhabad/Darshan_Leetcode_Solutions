@@ -19,5 +19,17 @@ public:
 
  }
   return nums;
+
+  //approach 2
+//    const int n=nums.size();
+//         static int pos[1000001]; //sattis int vector all nums[i] are unique 
+//         for(int i=0; i<n; i++)
+//             pos[nums[i]]=i; in position arr store pos of nums[i]//element 
+//         for(auto& op: operations){
+//             nums[pos[op[0]]]=op[1]; // it will give index of stored eleemnt pos[op[0]]
+//             pos[op[1]]=pos[op[0]]; no make changes in position array 
+//         }
+//         return nums;
+//     }
     }
 };
