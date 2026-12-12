@@ -1,6 +1,9 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
+
+
+        //nlogn
 //         //3 numbers so anyhow we can convert their product into +ve 
 
 //         //2 +ve * 105 or tow smallest -ve *105 or biggest +ve * smallest -ve *-105
@@ -48,16 +51,50 @@ public:
 // return ans*1e5;
 
 //nlogn 
- sort(nums.begin(), nums.end());
+//  sort(nums.begin(), nums.end());
 
-        int n = nums.size();
-        long long M = 100000;
+//         int n = nums.size();
+//         long long M = 100000;
 
-        long long a = 1LL * nums[0] * nums[1] * M;
+//         long long a = 1LL * nums[0] * nums[1] * M;
 
-        long long b = 1LL * nums[n-1] * nums[n-2] * M;
+//         long long b = 1LL * nums[n-1] * nums[n-2] * M;
 
-        long long c = 1LL * nums[0] * nums[n-1] * (-M);
+//         long long c = 1LL * nums[0] * nums[n-1] * (-M);
+
+//         return max({a, b, c});
+
+
+//O(n)
+//TRACK 4 extremes 
+ long long M = 100000;
+
+        long long mn1 = LLONG_MAX, mn2 = LLONG_MAX;
+        long long mx1 = LLONG_MIN, mx2 = LLONG_MIN;
+
+        for (int x : nums) {
+            // Two smallest
+            if (x < mn1) {
+                mn2 = mn1;
+                mn1 = x;
+            }
+            else if (x < mn2) {
+                mn2 = x;
+            }
+
+            // Two largest
+            if (x > mx1) {
+                mx2 = mx1;
+                mx1 = x;
+            }
+            else if (x > mx2) {
+                mx2 = x;
+            }
+        }
+
+        long long a = mn1 * mn2 * M;
+        long long b = mx1 * mx2 * M;
+        long long c = mn1 * mx1 * (-M);
 
         return max({a, b, c});
 
