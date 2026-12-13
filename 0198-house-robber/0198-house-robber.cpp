@@ -1,57 +1,67 @@
 class Solution {
 public:
-    int rob(vector<int>& nums) {
-        //TABULATION - BOTTOM UP 
-        // 1 data structure = 1D array 
-        // 2 what to store = maximum  amnt upto current step 
-        //3 initialize with  smallest ans 
-int n=nums.size();
-        vector<int>dp(n+1,-1);
-        if(n == 0) return 0;
-        if(n == 1) return nums[0];
-        dp[0]=nums[0];
-        dp[1] = max(nums[0], nums[1]);
-
-        for(int i = 2; i < n; i++) {
-            dp[i] = max(
-                dp[i-1],             // Skip current house
-                nums[i] + dp[i-2]    // Rob current house
-            );
-        }
-
-return dp[n-1]; // maximum amount upto currentt point consideringa ll cases including current house exclusing current house 
-        
-    }
-};
-
-//MEMOIZATION - TOP DOWN
-
-// build simple recursive solution then only apply dp
-
-// class Solution {
-// public:
-// //recursion gives overflow so lets use dp memoization 
-// int getamnt(int st,vector<int>& nums,int n,vector<int>& dp){
-//     //BC 
-   
-//     if(st>=n) return 0;
-
-//     if(dp[st]!=-1) return dp[st]; //already calculated 
-//     //rob current house
-
-//     int fst=nums[st]+getamnt(st+2,nums,n,dp);
-//     // skip the curren house 
-//     int snd=getamnt(st+1,nums,n,dp);
-
-// return dp[st]=max(fst,snd);
+// int ans=0;
+// void getval(int i,vector<int>& nums,int temp,int n){
+//     //bc
+//     if(i>=n){
+//         ans=max(ans,temp);
+//         return;
+//     }
+//     //rob current house //adjacent can't be robbed
+//     getval(i+2,nums,temp+nums[i],n);
+//     getval(i+1,nums,temp,n);//not rob
 
 // }
-//     int rob(vector<int>& nums) {
-//       int n=nums.size();
-//         // choices as we can st from 1st house or house adjacent to it that is 2nd house 
-//         vector<int>dp(n+1,-1);
-       
-//         return getamnt(0,nums,n,dp);
-        
-//     }
-// };
+
+//can write tehse as
+
+int getval(int i,vector<int>& nums,int n,vector<int>&dp){
+    //bc
+     if(i >= n) return 0;
+    if(dp[i]!=-1) return dp[i];
+    //rob current house //adjacent can't be robbed
+   int f=  nums[i] + getval(i+2,nums,n,dp);
+  int s=  getval(i+1,nums,n,dp);//not rob
+  return dp[i]=max(f,s); //optimal value
+
+}
+
+
+    int rob(vector<int>& nums) {
+        //to get maximum amount either start with first house or 2nd house 
+//recursion 
+//houses are in st line we have 2 choices .. eiitehr rob or not rob 
+// if rob adjacent can be robbeed
+
+//tc=2^n exponential 
+int n=nums.size();
+// int ans=0;
+
+
+//overlapping subporlems tle so dp 
+// memoization
+vector<int>dp(n,-1);
+  return getval(0,nums,n,dp);
+// return ans;
+
+
+
+
+
+
+//won't work ex 2,1,1,2
+
+// int n=nums.size();
+// int ans=0;
+// for(int i=0;i<n;i+=2){
+//     ans+=nums[i];
+// }
+// int p=0;
+
+// for(int i=1;i<n;i+=2){
+// p+=nums[i];
+// }
+// return max(ans,p);
+
+    }
+};
