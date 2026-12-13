@@ -1,40 +1,45 @@
 class Solution {
 public:
+    int getval(int i,vector<int>& nums,int n,vector<int>&dp){
+    //bc
+     if(i >= n) return 0;
+    if(dp[i]!=-1) return dp[i];
+    //rob current house //adjacent can't be robbed
+   int f=  nums[i] + getval(i+2,nums,n,dp);
+  int s=  getval(i+1,nums,n,dp);//not rob
+  return dp[i]=max(f,s); //optimal value
+
+}
+
+
     int rob(vector<int>& nums) {
-        
-      int n = nums.size();
+       // cicle + /n  and for -  n+i-val/n;
 
-        if(n ==1)
-            return nums[0];
-        else if(n==2) return max(nums[0],nums[1]);
+int n=nums.size();
+// int ans=0;
 
-        // Case 1: Don't rob first house = make it linear 
+
+//overlapping subporlems tle so dp 
+// memoization
+//in circular 1st and last house are adjacent 
+
+//edge case 
+  if(n == 1) return nums[0];
+ // Case 1: Exclude last house
+
         vector<int> dp1(n, -1);
+        int a = getval(0, nums, n-1, dp1);
 
-        dp1[1] = nums[1];
-        dp1[2] = max(nums[1], nums[2]);
-
-        for(int i = 3; i < n; i++) {
-            dp1[i] = max(dp1[i-2] + nums[i], dp1[i-1]);
-        }
-
-        int ans1 = dp1[n-1];
-
-
-        // Case 2: Don't rob last house = make it linear 
+        // Case 2: Exclude first house
         vector<int> dp2(n, -1);
+        int b = getval(1, nums, n, dp2);
 
-        dp2[0] = nums[0];
-        dp2[1] = max(nums[0], nums[1]);
-
-        for(int i = 2; i < n-1; i++) {
-            dp2[i] = max(dp2[i-2] + nums[i], dp2[i-1]);
-        }
-
-        int ans2 = dp2[n-2];
+        return max(a, b);
 
 
-        return max(ans1, ans2);
-        
+
+
+
+
     }
 };
