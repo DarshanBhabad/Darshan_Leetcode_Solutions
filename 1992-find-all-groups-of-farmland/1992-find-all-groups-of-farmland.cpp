@@ -34,3 +34,45 @@ void dfs(int i,int j,vector<vector<int>>& land,int m,int n,int &k,int &l){
         return ans;
     }
 };
+
+// class Solution {
+// public:
+//     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
+
+//         vector<vector<int>> ans;
+
+//         int m = land.size();
+//         int n = land[0].size();
+
+//         for(int i=0; i<m; i++){
+//             for(int j=0; j<n; j++){
+
+//                 if(land[i][j] == 1){
+
+//                     int k=i, l=j;
+
+//                     // Find bottom row
+//                     while(k<m && land[k][j]==1){
+//                         k++;
+//                     }
+
+//                     // Find rightmost column
+//                     while(l<n && land[i][l]==1){
+//                         l++;
+//                     }
+
+//                     // Mark entire rectangle visited
+//                     for(int r=i; r<k; r++){
+//                         for(int c=j; c<l; c++){
+//                             land[r][c]=0;
+//                         }
+//                     }
+
+//                     ans.push_back({i,j,k-1,l-1});
+//                 }
+//             }
+//         }
+
+//         return ans;
+//     }
+// };
