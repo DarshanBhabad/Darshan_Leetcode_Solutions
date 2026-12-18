@@ -68,3 +68,15 @@ vector<vector<vector<int>>> dp(
     return max(0, getvalue(0, 0, 0,grid, n, m,dp));
 }
 };
+
+//4D dp 
+// int getvalue(int i, int j, int i1, int j1,
+//              vector<vector<int>>& grid,
+//              int n, int m,
+//              vector<vector<vector<vector<int>>>>& dp)
+
+
+// //int getvalue(int i, int j, int i1, int j1,
+//              vector<vector<int>>& grid,
+//              int n, int m,
+//              vector<vector<vector<vector<int>>>>& dp)
