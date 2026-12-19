@@ -7,5 +7,13 @@ public:
             if(s.find(l)==0) cnt++;
         }
         return cnt;
+        //int count=0;
+        //extract substring of ength of it's from sand comapre both
+        // for(auto it: words)
+        // {
+        //     string str = s.substr(0, it.size());
+        //     if(str == it) count++;            
+        // }
+        // return count;
     }
 };
