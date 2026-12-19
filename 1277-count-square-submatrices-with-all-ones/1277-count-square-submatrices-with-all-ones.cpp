@@ -6,7 +6,7 @@ public:
         if(i >= m || j >= n) return 0;
         if(dp[i][j]!=-1) return dp[i][j]; // hpw many matrixes are thee from these index including him 
         // 1*1   + ... others if possible
-        if(matrix[i][j] == 0) return 0;
+        if(matrix[i][j] == 0) return dp[i][j]=0;
         
 
         int a = getval(i+1, j, matrix, m, n,dp);
@@ -26,8 +26,8 @@ public:
         vector<vector<int>>dp(m,vector<int>(n,-1));
         for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
-                  
-                      ans+= getval(i, j, matrix, m, n,dp);
+                  if(matrix[i][j]==1) ans+= getval(i, j, matrix, m, n,dp);
+                      
 
                   
             }
