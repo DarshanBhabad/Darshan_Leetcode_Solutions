@@ -56,19 +56,33 @@ for(int i = 0; i < n; i++) {
         // have they owould have illuminated i so try to place bulb at i+1 for
         // last position place at i so max(i+1,n-1)
 
+        // for(int i = 0; i < n; i++) {
+
+        //     if (vis[i] == 0) {
+
+        //         ans++;
+
+        //         int pos = min(i + 1, n - 1);
+
+        //         for(int j = max(0, pos - 1); j <= min(n - 1, pos + 1); j++) {
+        //             vis[j] = 1;
+        //         }
+        //     }
+    //}
+        //after placing bulb at i+1 we olny need to skip i,i+1, i+2
         for(int i = 0; i < n; i++) {
 
-            if (vis[i] == 0) {
+    if (vis[i] == 0) {
 
-                ans++;
+        ans++;
 
-                int pos = min(i + 1, n - 1);
+        int pos = min(i + 1, n - 1); // position to install bulb 
 
-                for(int j = max(0, pos - 1); j <= min(n - 1, pos + 1); j++) {
-                    vis[j] = 1;
-                }
-            }
-        }
+        i = min(n - 1, pos + 1); // take i to  pos+1 
+        //again for loops ++
+    }
+}
+        
         return ans;
     }
 };
