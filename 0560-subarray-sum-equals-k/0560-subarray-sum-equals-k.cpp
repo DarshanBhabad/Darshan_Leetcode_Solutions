@@ -16,12 +16,17 @@ public:
        for(int j=0 ;j<n;j++){
         if(ps[j]==k)cnt++; //case:1 ps is required sum i.e k
         
-        //case2.... ps[i-1]=ps[j]-k  -- imp formula 
+        //case2....
+        //we need suarray sum to be k 
+        // so i appears before j and we can calculate sum betn any i and j by using p[j]-p[i-1]=k
+        // so whereever we find ps[i-1] will lead us to k 
+        // ps[i-1]=ps[j]-k  -- imp formula 
         int val=ps[j]-k;
         if(m.find(val)!=m.end()){
             //value exist 
             cnt+=m[val]; //cnt incresed by freq of that val
         }
+
         
         m[ps[j]]++;//current chya before sarv add ahet ps map madhe and we are finding subarray(continuous) so later chya entirs map madhe naslya tari chalel
 
