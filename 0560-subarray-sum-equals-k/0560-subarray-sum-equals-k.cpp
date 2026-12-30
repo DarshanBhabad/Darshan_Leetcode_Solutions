@@ -15,7 +15,10 @@ public:
        unordered_map<int,int>m;
        for(int j=0 ;j<n;j++){
         if(ps[j]==k)cnt++; //case:1 ps is required sum i.e k
-        
+         //ex 1,2 we dont ahve entry 3-3 =0 we dont have 0 in map but it is valid
+              // for i=0 case ps[j]=k and ps[0]=ps[-1]=0 we consider it 0 ps[i-1]=0 for i=0
+
+              
         //case2....
         //we need suarray sum to be k 
         // so i appears before j and we can calculate sum betn any i and j by using p[j]-p[i-1]=k
