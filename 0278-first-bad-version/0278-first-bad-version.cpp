@@ -15,10 +15,10 @@ public:
             mid=st+(end-st)/2;
             if(isBadVersion(mid)){//if its bad versrsion go to find first bad 
                 ans=mid;
-                end=mid;
+                end=mid; //mid can be our ans i.e first bad version so we dont eliminate  it from the window 
             }
             else{//not bad fidn mbad 
-            st=mid+1;
+            st=mid+1; // we definately know mdi isnt the ans  so mid+1
             
 
             }
