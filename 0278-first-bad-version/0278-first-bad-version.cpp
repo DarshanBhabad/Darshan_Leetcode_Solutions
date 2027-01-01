@@ -11,11 +11,11 @@ public:
         int st=1;
         int end=n;
         int ans=n;
-        while(st<end){
+        while(st<=end){
             mid=st+(end-st)/2;
             if(isBadVersion(mid)){//if its bad versrsion go to find first bad 
                 ans=mid;
-                end=mid; //mid can be our ans i.e first bad version so we dont eliminate  it from the window 
+                end=mid-1; // we store mid in ans that why mid-1 here
             }
             else{//not bad fidn mbad 
             st=mid+1; // we definately know mdi isnt the ans  so mid+1
